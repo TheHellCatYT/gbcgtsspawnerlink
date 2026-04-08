@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "gbcgtsspawnerlink",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "1c083695-dd50-4e03-b4cb-dc51ac1d1d9c",
+			"database_name": "gbcgtsspawner"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
